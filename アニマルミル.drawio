@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36">
   <diagram name="ページ1" id="pHz5Qj9rXcHrBJZ8pDJP">
-    <mxGraphModel dx="5847" dy="3326" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="5713" dy="3195" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2078,7 +2078,7 @@
         <mxCell id="SMv48NOgH43Oxh52hyiy-82" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;Beagle Bone&lt;/b&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="64.96" width="130" x="2237.69" y="-228.46000000000004" as="geometry" />
         </mxCell>
-        <mxCell id="SMv48NOgH43Oxh52hyiy-83" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;4Gim&lt;/b&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="SMv48NOgH43Oxh52hyiy-83" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;クレードル&lt;/b&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="64.96" width="130" x="2408.35" y="-228.46000000000004" as="geometry" />
         </mxCell>
         <mxCell id="SMv48NOgH43Oxh52hyiy-84" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;font style=&quot;font-size: 25px;&quot;&gt;&lt;b&gt;IM920s&lt;/b&gt;&lt;br&gt;&lt;/font&gt;" vertex="1">
