@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="5.0 (Macintosh; Intel Mac OS X 10_14_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.116 Safari/537.36">
   <diagram id="R2lEEEUBdFMjLlhIrx00" name="ページ-1">
-    <mxGraphModel dx="4279" dy="6869" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
+    <mxGraphModel dx="2475" dy="5828" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0" extFonts="Permanent Marker^https://fonts.googleapis.com/css?family=Permanent+Marker">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1655,7 +1655,7 @@
         <mxCell id="VGXL2psani4huuk3XW4m-318" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;外側の縦断&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="603.43" x="4704.38" y="-800" as="geometry" />
         </mxCell>
-        <mxCell id="VGXL2psani4huuk3XW4m-319" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;外周&lt;/span&gt;" vertex="1">
+        <mxCell id="VGXL2psani4huuk3XW4m-319" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;広い外周&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="603.43" x="1611.8100000000002" y="-790" as="geometry" />
         </mxCell>
         <mxCell id="VGXL2psani4huuk3XW4m-320" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;往復&lt;/span&gt;" vertex="1">
@@ -2057,7 +2057,7 @@
         <mxCell id="awg_4cd4ipW29ihrwbhh-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;fontColor=#CC6600;" value="&lt;font style=&quot;font-size: 30px;&quot;&gt;&lt;b&gt;00:23&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="129.41" x="5098.2" y="-2435.5" as="geometry" />
         </mxCell>
-        <mxCell id="awg_4cd4ipW29ihrwbhh-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;外周（狭い）&lt;/span&gt;" vertex="1">
+        <mxCell id="awg_4cd4ipW29ihrwbhh-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="&lt;span style=&quot;font-size: 40px;&quot;&gt;外周&lt;/span&gt;" vertex="1">
           <mxGeometry height="30" width="603.43" x="1661.0000000000005" y="-2910" as="geometry" />
         </mxCell>
         <mxCell id="awg_4cd4ipW29ihrwbhh-64" edge="1" parent="1" style="endArrow=blockThin;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=10;endFill=1;fillColor=#dae8fc;strokeColor=#3333FF;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=1;exitDx=0;exitDy=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;opacity=50;opacityGroup=1;" value="">
